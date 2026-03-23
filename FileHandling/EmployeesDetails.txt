@@ -1,0 +1,10 @@
+The Employee ID:101
+The Employee Name:Rahul
+The Employee Basic: 12000.0
+The Employee HRA:4800.0
+The Employee TA:3600.0
+The Employee  DA: 4800.0
+The Employee  PF: 1500.0
+The Employee  ESI : 240.0
+The Employee Gross Salary : 25200.0
+The Employee Net Salary :23460.0
